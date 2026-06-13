@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Свадебное приглашение с календарем, обратным отсчетом, таймингом и важной информацией для гостей."
+    />
+    <title>Свадебное приглашение</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero__floral hero__floral--top" src="assets/floral-corner.svg" alt="" />
+        <img class="hero__floral hero__floral--bottom" src="assets/floral-corner.svg" alt="" />
+
+        <p class="eyebrow">Свадебное приглашение</p>
+        <h1 id="hero-title"><span data-bride>Яна</span> &amp; <span data-groom>Дамир</span></h1>
+        <p class="hero__date" data-wedding-date-text>30 июля 2026</p>
+        <p class="hero__lead">
+          Мы будем счастливы разделить с вами день, с которого начнется наша семья.
+        </p>
+        <a class="hero__button" href="#guest-info">Информация для гостей</a>
+      </section>
+
+      <section class="section section--calendar" aria-labelledby="calendar-title">
+        <div class="section__heading">
+          <p class="eyebrow">Дата</p>
+          <h2 id="calendar-title">Отметьте этот день</h2>
+        </div>
+        <div class="calendar-card" aria-live="polite">
+          <div class="calendar-card__header">
+            <span data-calendar-month>Июль</span>
+            <strong data-calendar-year>2026</strong>
+          </div>
+          <div class="calendar" data-calendar></div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="countdown-title">
+        <div class="section__heading">
+          <p class="eyebrow">До встречи</p>
+          <h2 id="countdown-title">Обратный отсчет</h2>
+        </div>
+        <div class="countdown" data-countdown>
+          <div class="countdown__item">
+            <strong data-countdown-days>00</strong>
+            <span>дней</span>
+          </div>
+          <div class="countdown__item">
+            <strong data-countdown-hours>00</strong>
+            <span>часов</span>
+          </div>
+          <div class="countdown__item">
+            <strong data-countdown-minutes>00</strong>
+            <span>минут</span>
+          </div>
+          <div class="countdown__item">
+            <strong data-countdown-seconds>00</strong>
+            <span>секунд</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--timeline" aria-labelledby="timeline-title">
+        <div class="section__heading">
+          <p class="eyebrow">План дня</p>
+          <h2 id="timeline-title">Тайминг</h2>
+        </div>
+        <div class="timeline" data-timeline></div>
+      </section>
+
+      <section class="section guest-info" id="guest-info" aria-labelledby="guest-title">
+        <div class="section__heading">
+          <p class="eyebrow">Важно</p>
+          <h2 id="guest-title">Информация для гостей</h2>
+        </div>
+        <div class="guest-grid" data-guest-info></div>
+      </section>
+
+      <footer class="footer">
+        <p>С любовью, <span data-bride>Яна</span> и <span data-groom>Дамир</span></p>
+      </footer>
+    </main>
+  </body>
+</html>
